@@ -1,0 +1,41 @@
+[hate] device=cpu threads=8 train=4408 dev=496 test=1549
+token length train: mean=33.8 p95=67 p99=87 max=289 -> max_length=87 (truncates 0.98%)
+Map:   0%|          | 0/4408 [00:00<?, ? examples/s]Map:  68%|██████▊   | 3000/4408 [00:00<00:00, 25988.41 examples/s]Map: 100%|██████████| 4408/4408 [00:00<00:00, 26032.98 examples/s]
+Map:   0%|          | 0/496 [00:00<?, ? examples/s]Map: 100%|██████████| 496/496 [00:00<00:00, 21562.09 examples/s]
+Map:   0%|          | 0/1549 [00:00<?, ? examples/s]Map: 100%|██████████| 1549/1549 [00:00<00:00, 26472.68 examples/s]
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 22883.51it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: dccuchile/bert-base-spanish-wwm-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.decoder.bias               | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+bert.pooler.dense.weight                   | MISSING    | 
+bert.pooler.dense.bias                     | MISSING    | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+finalizing from checkpoint-552 (best dev macro-F1 0.8597325311179511, epochs completed 2.0)
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:   7%|▋         | 15/201 [00:00<00:01, 126.22it/s]Loading weights:  18%|█▊        | 36/201 [00:00<00:00, 165.81it/s]Loading weights:  26%|██▋       | 53/201 [00:00<00:01, 136.14it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 522.86it/s]
+  0%|          | 0/8 [00:00<?, ?it/s] 25%|██▌       | 2/8 [00:05<00:16,  2.76s/it] 38%|███▊      | 3/8 [00:11<00:20,  4.15s/it] 50%|█████     | 4/8 [00:17<00:19,  4.89s/it] 62%|██████▎   | 5/8 [00:23<00:15,  5.12s/it] 75%|███████▌  | 6/8 [00:29<00:10,  5.35s/it] 88%|████████▊ | 7/8 [00:35<00:05,  5.76s/it]100%|██████████| 8/8 [00:40<00:00,  5.51s/it]100%|██████████| 8/8 [00:40<00:00,  5.10s/it]
+  0%|          | 0/25 [00:00<?, ?it/s]  8%|▊         | 2/25 [00:04<00:50,  2.22s/it] 12%|█▏        | 3/25 [00:07<00:54,  2.50s/it] 16%|█▌        | 4/25 [00:09<00:51,  2.47s/it] 20%|██        | 5/25 [00:11<00:45,  2.29s/it] 24%|██▍       | 6/25 [00:13<00:37,  1.97s/it] 28%|██▊       | 7/25 [00:20<01:08,  3.81s/it] 32%|███▏      | 8/25 [00:25<01:10,  4.14s/it] 36%|███▌      | 9/25 [00:28<01:02,  3.91s/it] 40%|████      | 10/25 [00:31<00:52,  3.48s/it] 44%|████▍     | 11/25 [00:33<00:42,  3.07s/it] 48%|████▊     | 12/25 [00:34<00:32,  2.52s/it] 52%|█████▏    | 13/25 [00:42<00:47,  3.96s/it] 56%|█████▌    | 14/25 [00:46<00:45,  4.17s/it] 60%|██████    | 15/25 [00:49<00:38,  3.87s/it] 64%|██████▍   | 16/25 [00:52<00:31,  3.45s/it] 68%|██████▊   | 17/25 [00:54<00:24,  3.01s/it] 72%|███████▏  | 18/25 [00:55<00:17,  2.51s/it] 76%|███████▌  | 19/25 [01:03<00:23,  3.97s/it] 80%|████████  | 20/25 [01:07<00:20,  4.13s/it] 84%|████████▍ | 21/25 [01:10<00:15,  3.85s/it] 88%|████████▊ | 22/25 [01:13<00:10,  3.48s/it] 92%|█████████▏| 23/25 [01:15<00:06,  3.05s/it] 96%|█████████▌| 24/25 [01:16<00:02,  2.53s/it]100%|██████████| 25/25 [01:17<00:00,  2.11s/it]100%|██████████| 25/25 [01:18<00:00,  3.12s/it]
+
+TEST accuracy=0.4913 macroF1=0.4876 weightedF1=0.4967
+              precision    recall  f1-score   support
+
+    NON_HATE     0.5995    0.4765    0.5310       936
+ HATE_SPEECH     0.3913    0.5139    0.4443       613
+
+    accuracy                         0.4913      1549
+   macro avg     0.4954    0.4952    0.4876      1549
+weighted avg     0.5171    0.4913    0.4967      1549
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  3.40it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  3.40it/s]
+saved model + tokenizer -> C:\Users\ADITI CHAUHAN\OneDrive\Desktop\nlp\SafeSpeak\saved_models\beto_hate

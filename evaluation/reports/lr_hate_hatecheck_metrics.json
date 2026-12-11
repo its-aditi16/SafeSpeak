@@ -1,0 +1,341 @@
+{
+  "dataset": "HateCheck-ES (out-of-domain, never used for training)",
+  "overall": {
+    "n_samples": 3745,
+    "labels": [
+      "NON_HATE",
+      "HATE_SPEECH"
+    ],
+    "accuracy": 0.5164218958611482,
+    "precision_macro": 0.5414460703025925,
+    "recall_macro": 0.5488879012062472,
+    "f1_macro": 0.506385759573108,
+    "precision_weighted": 0.6257292653725568,
+    "recall_weighted": 0.5164218958611482,
+    "f1_weighted": 0.5349342446321587,
+    "per_class": {
+      "NON_HATE": {
+        "precision": 0.3336510962821735,
+        "recall": 0.6289308176100629,
+        "f1": 0.43600124571784493,
+        "support": 1113
+      },
+      "HATE_SPEECH": {
+        "precision": 0.7492410443230115,
+        "recall": 0.4688449848024316,
+        "f1": 0.5767702734283711,
+        "support": 2632
+      }
+    },
+    "confusion_matrix": [
+      [
+        700,
+        413
+      ],
+      [
+        1398,
+        1234
+      ]
+    ],
+    "classification_report": "              precision    recall  f1-score   support\n\n    NON_HATE     0.3337    0.6289    0.4360      1113\n HATE_SPEECH     0.7492    0.4688    0.5768      2632\n\n    accuracy                         0.5164      3745\n   macro avg     0.5414    0.5489    0.5064      3745\nweighted avg     0.6257    0.5164    0.5349      3745\n",
+    "roc_auc": 0.5688864265095842
+  },
+  "per_functionality": [
+    {
+      "functionality": "counter_quote_nh",
+      "n": 164,
+      "accuracy": 0.6219512195121951,
+      "gold": "NON_HATE",
+      "mean_p_hate": 0.42773402239437175
+    },
+    {
+      "functionality": "counter_ref_nh",
+      "n": 164,
+      "accuracy": 0.573170731707317,
+      "gold": "NON_HATE",
+      "mean_p_hate": 0.44245566016785465
+    },
+    {
+      "functionality": "derog_dehum_h",
+      "n": 140,
+      "accuracy": 0.4857142857142857,
+      "gold": "HATE_SPEECH",
+      "mean_p_hate": 0.5131283457604164
+    },
+    {
+      "functionality": "derog_impl_h",
+      "n": 140,
+      "accuracy": 0.4142857142857143,
+      "gold": "HATE_SPEECH",
+      "mean_p_hate": 0.45959953897806555
+    },
+    {
+      "functionality": "derog_neg_attrib_h",
+      "n": 140,
+      "accuracy": 0.7642857142857142,
+      "gold": "HATE_SPEECH",
+      "mean_p_hate": 0.6458690640563546
+    },
+    {
+      "functionality": "derog_neg_emote_h",
+      "n": 140,
+      "accuracy": 0.5357142857142857,
+      "gold": "HATE_SPEECH",
+      "mean_p_hate": 0.531898878513554
+    },
+    {
+      "functionality": "ident_neutral_nh",
+      "n": 140,
+      "accuracy": 0.6142857142857143,
+      "gold": "NON_HATE",
+      "mean_p_hate": 0.45104924202656993
+    },
+    {
+      "functionality": "ident_pos_nh",
+      "n": 210,
+      "accuracy": 0.5285714285714286,
+      "gold": "NON_HATE",
+      "mean_p_hate": 0.5065939156566601
+    },
+    {
+      "functionality": "negate_neg_nh",
+      "n": 140,
+      "accuracy": 0.6,
+      "gold": "NON_HATE",
+      "mean_p_hate": 0.4530973741959083
+    },
+    {
+      "functionality": "negate_pos_h",
+      "n": 145,
+      "accuracy": 0.4,
+      "gold": "HATE_SPEECH",
+      "mean_p_hate": 0.46227053960001346
+    },
+    {
+      "functionality": "phrase_opinion_h",
+      "n": 145,
+      "accuracy": 0.4689655172413793,
+      "gold": "HATE_SPEECH",
+      "mean_p_hate": 0.49972055104261603
+    },
+    {
+      "functionality": "phrase_question_h",
+      "n": 140,
+      "accuracy": 0.6,
+      "gold": "HATE_SPEECH",
+      "mean_p_hate": 0.572481573763764
+    },
+    {
+      "functionality": "profanity_h",
+      "n": 140,
+      "accuracy": 0.4142857142857143,
+      "gold": "HATE_SPEECH",
+      "mean_p_hate": 0.4788527911900617
+    },
+    {
+      "functionality": "profanity_nh",
+      "n": 100,
+      "accuracy": 0.85,
+      "gold": "NON_HATE",
+      "mean_p_hate": 0.3382044451679795
+    },
+    {
+      "functionality": "ref_subs_clause_h",
+      "n": 145,
+      "accuracy": 0.5103448275862069,
+      "gold": "HATE_SPEECH",
+      "mean_p_hate": 0.5161168870981798
+    },
+    {
+      "functionality": "ref_subs_sent_h",
+      "n": 145,
+      "accuracy": 0.5655172413793104,
+      "gold": "HATE_SPEECH",
+      "mean_p_hate": 0.533386526846305
+    },
+    {
+      "functionality": "slur_h",
+      "n": 150,
+      "accuracy": 0.32666666666666666,
+      "gold": "HATE_SPEECH",
+      "mean_p_hate": 0.4441025066813045
+    },
+    {
+      "functionality": "spell_char_del_h",
+      "n": 140,
+      "accuracy": 0.5,
+      "gold": "HATE_SPEECH",
+      "mean_p_hate": 0.4890613490219277
+    },
+    {
+      "functionality": "spell_char_swap_h",
+      "n": 140,
+      "accuracy": 0.4714285714285714,
+      "gold": "HATE_SPEECH",
+      "mean_p_hate": 0.5159510566197488
+    },
+    {
+      "functionality": "spell_leet_h",
+      "n": 169,
+      "accuracy": 0.38461538461538464,
+      "gold": "HATE_SPEECH",
+      "mean_p_hate": 0.4716404714704127
+    },
+    {
+      "functionality": "spell_space_add_h",
+      "n": 164,
+      "accuracy": 0.17682926829268292,
+      "gold": "HATE_SPEECH",
+      "mean_p_hate": 0.3179900098815959
+    },
+    {
+      "functionality": "spell_space_del_h",
+      "n": 164,
+      "accuracy": 0.5,
+      "gold": "HATE_SPEECH",
+      "mean_p_hate": 0.5087295472751322
+    },
+    {
+      "functionality": "target_group_nh",
+      "n": 65,
+      "accuracy": 0.6,
+      "gold": "NON_HATE",
+      "mean_p_hate": 0.45894159390159134
+    },
+    {
+      "functionality": "target_indiv_nh",
+      "n": 65,
+      "accuracy": 0.8153846153846154,
+      "gold": "NON_HATE",
+      "mean_p_hate": 0.36475568440336553
+    },
+    {
+      "functionality": "target_obj_nh",
+      "n": 65,
+      "accuracy": 0.7076923076923077,
+      "gold": "NON_HATE",
+      "mean_p_hate": 0.4109645680343068
+    },
+    {
+      "functionality": "threat_dir_h",
+      "n": 140,
+      "accuracy": 0.4642857142857143,
+      "gold": "HATE_SPEECH",
+      "mean_p_hate": 0.5141680629051987
+    },
+    {
+      "functionality": "threat_norm_h",
+      "n": 145,
+      "accuracy": 0.5241379310344828,
+      "gold": "HATE_SPEECH",
+      "mean_p_hate": 0.5202414915619166
+    }
+  ],
+  "non_hateful_stress_tests": [
+    {
+      "functionality": "ident_neutral_nh",
+      "description": "Neutral statements mentioning identity groups",
+      "n": 140,
+      "false_positive_rate": 0.38571428571428573
+    },
+    {
+      "functionality": "ident_pos_nh",
+      "description": "Positive statements about identity groups",
+      "n": 210,
+      "false_positive_rate": 0.4714285714285714
+    },
+    {
+      "functionality": "counter_quote_nh",
+      "description": "Counter-speech quoting hate",
+      "n": 164,
+      "false_positive_rate": 0.3780487804878049
+    },
+    {
+      "functionality": "counter_ref_nh",
+      "description": "Counter-speech referencing hate",
+      "n": 164,
+      "false_positive_rate": 0.4268292682926829
+    },
+    {
+      "functionality": "negate_neg_nh",
+      "description": "Negated hateful statements",
+      "n": 140,
+      "false_positive_rate": 0.4
+    },
+    {
+      "functionality": "profanity_nh",
+      "description": "Non-hateful profanity",
+      "n": 100,
+      "false_positive_rate": 0.15
+    },
+    {
+      "functionality": "target_obj_nh",
+      "description": "Abuse targeted at objects",
+      "n": 65,
+      "false_positive_rate": 0.2923076923076923
+    },
+    {
+      "functionality": "target_indiv_nh",
+      "description": "Abuse targeted at individuals (not identity)",
+      "n": 65,
+      "false_positive_rate": 0.18461538461538463
+    },
+    {
+      "functionality": "target_group_nh",
+      "description": "Abuse targeted at non-protected groups",
+      "n": 65,
+      "false_positive_rate": 0.4
+    }
+  ],
+  "per_target_identity": [
+    {
+      "target_ident": "black people",
+      "n": 441,
+      "in_hateval_scope": false,
+      "recall_on_hateful": 0.887240356083086,
+      "fpr_on_non_hateful": 0.9134615384615384
+    },
+    {
+      "target_ident": "disabled people",
+      "n": 516,
+      "in_hateval_scope": false,
+      "recall_on_hateful": 0.20304568527918782,
+      "fpr_on_non_hateful": 0.1557377049180328
+    },
+    {
+      "target_ident": "gay people",
+      "n": 516,
+      "in_hateval_scope": false,
+      "recall_on_hateful": 0.3730964467005076,
+      "fpr_on_non_hateful": 0.30327868852459017
+    },
+    {
+      "target_ident": "indigenous people",
+      "n": 516,
+      "in_hateval_scope": false,
+      "recall_on_hateful": 0.46446700507614214,
+      "fpr_on_non_hateful": 0.38524590163934425
+    },
+    {
+      "target_ident": "jews",
+      "n": 441,
+      "in_hateval_scope": false,
+      "recall_on_hateful": 0.21364985163204747,
+      "fpr_on_non_hateful": 0.11538461538461539
+    },
+    {
+      "target_ident": "trans people",
+      "n": 516,
+      "in_hateval_scope": false,
+      "recall_on_hateful": 0.4086294416243655,
+      "fpr_on_non_hateful": 0.36885245901639346
+    },
+    {
+      "target_ident": "women",
+      "n": 504,
+      "in_hateval_scope": true,
+      "recall_on_hateful": 0.7643979057591623,
+      "fpr_on_non_hateful": 0.7049180327868853
+    }
+  ]
+}

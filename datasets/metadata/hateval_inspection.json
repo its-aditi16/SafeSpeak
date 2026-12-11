@@ -1,0 +1,263 @@
+{
+  "source": {
+    "name": "HatEval 2019 (SemEval-2019 Task 5), Spanish portion",
+    "url": "https://huggingface.co/datasets/valeriobasile/HatEval",
+    "license": "CC BY-NC 4.0 (non-commercial; attribution required)",
+    "access": "Gated on Hugging Face: accept the dataset conditions while logged in.",
+    "citation": "Basile, V., Bosco, C., Fersini, E., Nozza, D., Patti, V., Rangel Pardo, F. M., Rosso, P., & Sanguinetti, M. (2019). SemEval-2019 Task 5: Multilingual Detection of Hate Speech Against Immigrants and Women in Twitter. Proceedings of the 13th International Workshop on Semantic Evaluation, 54-63. https://aclanthology.org/S19-2007",
+    "annotations": {
+      "HS": "1 = hate speech against immigrants or women is present; 0 = absent",
+      "TR": "Target range, only meaningful when HS=1: 0 = generic group, 1 = specific individual",
+      "AG": "Aggressiveness, only meaningful when HS=1: 1 = aggressive, 0 = not aggressive"
+    },
+    "label_mapping": {
+      "HS=1": "HATE_SPEECH",
+      "HS=0": "NON_HATE (NOT 'NEUTRAL': HS=0 tweets may still be insulting, vulgar or hateful towards targets outside the annotation scope)",
+      "TR, AG": "kept as metadata; not used as training targets"
+    }
+  },
+  "raw_all_languages": {
+    "train": {
+      "n_rows": 13500,
+      "language_values": {
+        "en": 9000,
+        "es": 4500
+      }
+    },
+    "dev": {
+      "n_rows": 1500,
+      "language_values": {
+        "en": 1000,
+        "es": 500
+      }
+    },
+    "test": {
+      "n_rows": 4570,
+      "language_values": {
+        "en": 2971,
+        "es": 1599
+      }
+    }
+  },
+  "spanish": {
+    "train": {
+      "name": "HatEval-es/train",
+      "n_rows": 4500,
+      "columns": {
+        "id": "int64",
+        "text": "str",
+        "target": "str",
+        "language": "str",
+        "HS": "int64",
+        "TR": "int64",
+        "AG": "int64"
+      },
+      "missing_values": {
+        "id": 0,
+        "text": 0,
+        "target": 0,
+        "language": 0,
+        "HS": 0,
+        "TR": 0,
+        "AG": 0
+      },
+      "empty_texts": 0,
+      "exact_duplicate_texts": 0,
+      "label_distribution": {
+        "HS": {
+          "0": 2643,
+          "1": 1857
+        },
+        "TR": {
+          "0": 3371,
+          "1": 1129
+        },
+        "AG": {
+          "0": 2998,
+          "1": 1502
+        },
+        "target": {
+          "mig": 1618,
+          "mis": 2882
+        }
+      },
+      "text_length_chars": {
+        "count": 4500.0,
+        "mean": 128.28822222222223,
+        "std": 71.0191819158392,
+        "min": 6.0,
+        "25%": 74.0,
+        "50%": 114.0,
+        "75%": 168.0,
+        "max": 313.0
+      },
+      "text_length_words": {
+        "count": 4500.0,
+        "mean": 21.07888888888889,
+        "std": 11.952255490127243,
+        "min": 1.0,
+        "25%": 12.0,
+        "50%": 19.0,
+        "75%": 28.0,
+        "max": 59.0
+      },
+      "rows_HS0_with_TR_or_AG_1": 0,
+      "crosstab_HS_AG": {
+        "HS=0": {
+          "AG=0": 2643,
+          "AG=1": 0
+        },
+        "HS=1": {
+          "AG=0": 355,
+          "AG=1": 1502
+        }
+      }
+    },
+    "dev": {
+      "name": "HatEval-es/dev",
+      "n_rows": 500,
+      "columns": {
+        "id": "int64",
+        "text": "str",
+        "target": "str",
+        "language": "str",
+        "HS": "int64",
+        "TR": "int64",
+        "AG": "int64"
+      },
+      "missing_values": {
+        "id": 0,
+        "text": 0,
+        "target": 0,
+        "language": 0,
+        "HS": 0,
+        "TR": 0,
+        "AG": 0
+      },
+      "empty_texts": 0,
+      "exact_duplicate_texts": 0,
+      "label_distribution": {
+        "HS": {
+          "0": 278,
+          "1": 222
+        },
+        "TR": {
+          "0": 363,
+          "1": 137
+        },
+        "AG": {
+          "0": 324,
+          "1": 176
+        },
+        "target": {
+          "mig": 173,
+          "mis": 327
+        }
+      },
+      "text_length_chars": {
+        "count": 500.0,
+        "mean": 130.32,
+        "std": 71.8917411452093,
+        "min": 16.0,
+        "25%": 71.75,
+        "50%": 115.0,
+        "75%": 173.25,
+        "max": 308.0
+      },
+      "text_length_words": {
+        "count": 500.0,
+        "mean": 21.52,
+        "std": 12.389535955894587,
+        "min": 2.0,
+        "25%": 12.0,
+        "50%": 19.0,
+        "75%": 28.0,
+        "max": 60.0
+      },
+      "rows_HS0_with_TR_or_AG_1": 0,
+      "crosstab_HS_AG": {
+        "HS=0": {
+          "AG=0": 278,
+          "AG=1": 0
+        },
+        "HS=1": {
+          "AG=0": 46,
+          "AG=1": 176
+        }
+      }
+    },
+    "test": {
+      "name": "HatEval-es/test",
+      "n_rows": 1599,
+      "columns": {
+        "id": "int64",
+        "text": "str",
+        "target": "str",
+        "language": "str",
+        "HS": "int64",
+        "TR": "int64",
+        "AG": "int64"
+      },
+      "missing_values": {
+        "id": 0,
+        "text": 0,
+        "target": 0,
+        "language": 0,
+        "HS": 0,
+        "TR": 0,
+        "AG": 0
+      },
+      "empty_texts": 0,
+      "exact_duplicate_texts": 0,
+      "label_distribution": {
+        "HS": {
+          "0": 939,
+          "1": 660
+        },
+        "TR": {
+          "0": 1176,
+          "1": 423
+        },
+        "AG": {
+          "0": 1125,
+          "1": 474
+        },
+        "target": {
+          "mig": 800,
+          "mis": 799
+        }
+      },
+      "text_length_chars": {
+        "count": 1599.0,
+        "mean": 136.15509693558474,
+        "std": 84.40792665726488,
+        "min": 12.0,
+        "25%": 69.0,
+        "50%": 125.0,
+        "75%": 189.0,
+        "max": 846.0
+      },
+      "text_length_words": {
+        "count": 1599.0,
+        "mean": 21.862414008755472,
+        "std": 13.476901183435642,
+        "min": 2.0,
+        "25%": 11.0,
+        "50%": 20.0,
+        "75%": 30.0,
+        "max": 88.0
+      },
+      "rows_HS0_with_TR_or_AG_1": 0,
+      "crosstab_HS_AG": {
+        "HS=0": {
+          "AG=0": 939,
+          "AG=1": 0
+        },
+        "HS=1": {
+          "AG=0": 186,
+          "AG=1": 474
+        }
+      }
+    }
+  }
+}

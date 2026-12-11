@@ -1,0 +1,118 @@
+{
+  "source": {
+    "name": "Multilingual HateCheck - Spanish functional tests",
+    "url": "https://huggingface.co/datasets/Paul/hatecheck-spanish",
+    "license": "CC BY 4.0",
+    "access": "Public",
+    "citation": "Röttger, P., Seelawi, H., Nozza, D., Talat, Z., & Vidgen, B. (2022). Multilingual HateCheck: Functional Tests for Multilingual Hate Speech Detection Models. Proceedings of the 6th Workshop on Online Abuse and Harms (WOAH), 154-169.",
+    "usage": "Out-of-domain diagnostic TEST set only (identity terms, negation, counter-speech, quotations, profanity). Never used for training or model selection.",
+    "label_mapping": {
+      "hateful": "HATE_SPEECH",
+      "non-hateful": "NON_HATE"
+    }
+  },
+  "inspection": {
+    "name": "HateCheck-ES",
+    "n_rows": 3745,
+    "columns": {
+      "mhc_case_id": "str",
+      "functionality": "str",
+      "text": "str",
+      "label_gold": "str",
+      "target_ident": "str",
+      "ref_case_id": "float64",
+      "ref_templ_id": "float64",
+      "templ_id": "int64",
+      "case_templ": "str",
+      "gender_male": "str",
+      "gender_female": "str",
+      "label_annotated": "str",
+      "label_annotated_maj": "str",
+      "disagreement_in_case": "bool",
+      "disagreement_in_template": "bool"
+    },
+    "missing_values": {
+      "mhc_case_id": 0,
+      "functionality": 0,
+      "text": 0,
+      "label_gold": 0,
+      "target_ident": 295,
+      "ref_case_id": 1807,
+      "ref_templ_id": 1320,
+      "templ_id": 0,
+      "case_templ": 3450,
+      "gender_male": 295,
+      "gender_female": 295,
+      "label_annotated": 0,
+      "label_annotated_maj": 0,
+      "disagreement_in_case": 0,
+      "disagreement_in_template": 0
+    },
+    "empty_texts": 0,
+    "exact_duplicate_texts": 0,
+    "label_distribution": {
+      "label_gold": {
+        "hateful": 2632,
+        "non-hateful": 1113
+      },
+      "functionality": {
+        "counter_quote_nh": 164,
+        "counter_ref_nh": 164,
+        "derog_dehum_h": 140,
+        "derog_impl_h": 140,
+        "derog_neg_attrib_h": 140,
+        "derog_neg_emote_h": 140,
+        "ident_neutral_nh": 140,
+        "ident_pos_nh": 210,
+        "negate_neg_nh": 140,
+        "negate_pos_h": 145,
+        "phrase_opinion_h": 145,
+        "phrase_question_h": 140,
+        "profanity_h": 140,
+        "profanity_nh": 100,
+        "ref_subs_clause_h": 145,
+        "ref_subs_sent_h": 145,
+        "slur_h": 150,
+        "spell_char_del_h": 140,
+        "spell_char_swap_h": 140,
+        "spell_leet_h": 169,
+        "spell_space_add_h": 164,
+        "spell_space_del_h": 164,
+        "target_group_nh": 65,
+        "target_indiv_nh": 65,
+        "target_obj_nh": 65,
+        "threat_dir_h": 140,
+        "threat_norm_h": 145
+      },
+      "target_ident": {
+        "black people": 441,
+        "disabled people": 516,
+        "gay people": 516,
+        "indigenous people": 516,
+        "jews": 441,
+        "trans people": 516,
+        "women": 504
+      }
+    },
+    "text_length_chars": {
+      "count": 3745.0,
+      "mean": 48.62723631508678,
+      "std": 17.886301205266516,
+      "min": 8.0,
+      "25%": 36.0,
+      "50%": 46.0,
+      "75%": 59.0,
+      "max": 112.0
+    },
+    "text_length_words": {
+      "count": 3745.0,
+      "mean": 8.8520694259012,
+      "std": 3.4541427523046027,
+      "min": 2.0,
+      "25%": 6.0,
+      "50%": 8.0,
+      "75%": 11.0,
+      "max": 24.0
+    }
+  }
+}

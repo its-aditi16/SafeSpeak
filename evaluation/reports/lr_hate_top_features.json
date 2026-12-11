@@ -1,0 +1,206 @@
+{
+  "HATE_SPEECH": [
+    {
+      "feature": "word__la puta",
+      "weight": 4.856711215489683
+    },
+    {
+      "feature": "word__hijo de",
+      "weight": 4.715697552062495
+    },
+    {
+      "feature": "word__hijo",
+      "weight": 4.699292786370851
+    },
+    {
+      "feature": "word__escoria",
+      "weight": 3.0151276240940525
+    },
+    {
+      "feature": "word__mi perra",
+      "weight": 2.814132361968799
+    },
+    {
+      "feature": "word__acoso",
+      "weight": 2.602764776125161
+    },
+    {
+      "feature": "word__url",
+      "weight": 2.492508921466038
+    },
+    {
+      "feature": "word__puta madre",
+      "weight": 2.398796756271052
+    },
+    {
+      "feature": "word__puta mierda",
+      "weight": 2.3186510281785297
+    },
+    {
+      "feature": "char__ijo ",
+      "weight": 2.167300858942007
+    },
+    {
+      "feature": "word__puta vez",
+      "weight": 2.158548639111802
+    },
+    {
+      "feature": "word__tu puta",
+      "weight": 2.0942282922421387
+    },
+    {
+      "feature": "char__ijo",
+      "weight": 2.0755568167902037
+    },
+    {
+      "feature": "char__hijo ",
+      "weight": 2.065727353306192
+    },
+    {
+      "feature": "char__hijo",
+      "weight": 2.065475908357358
+    },
+    {
+      "feature": "char__ hijo",
+      "weight": 2.0321548366540085
+    },
+    {
+      "feature": "word__de",
+      "weight": 2.0022104925672597
+    },
+    {
+      "feature": "word__puta boca",
+      "weight": 2.002202487490509
+    },
+    {
+      "feature": "char__jo ",
+      "weight": 1.980699759684094
+    },
+    {
+      "feature": "word__eres un",
+      "weight": 1.8494351455036784
+    },
+    {
+      "feature": "char__jo",
+      "weight": 1.7557813237583888
+    },
+    {
+      "feature": "word__url url",
+      "weight": 1.7032511971271898
+    },
+    {
+      "feature": "word__de puta",
+      "weight": 1.6810642376884941
+    },
+    {
+      "feature": "word__ni puta",
+      "weight": 1.6368516733517866
+    },
+    {
+      "feature": "word__polla",
+      "weight": 1.635824799063662
+    }
+  ],
+  "NON_HATE": [
+    {
+      "feature": "word__perra",
+      "weight": -3.9584065563291015
+    },
+    {
+      "feature": "word__zorra",
+      "weight": -3.624996233280412
+    },
+    {
+      "feature": "word__callate puta",
+      "weight": -2.8133705103552105
+    },
+    {
+      "feature": "word__eres una",
+      "weight": -2.795233128382438
+    },
+    {
+      "feature": "char__rra ",
+      "weight": -2.503934809102286
+    },
+    {
+      "feature": "char__rra",
+      "weight": -2.344832384103079
+    },
+    {
+      "feature": "word__hija de",
+      "weight": -2.2273565845746597
+    },
+    {
+      "feature": "word__cállate puta",
+      "weight": -2.2267793910777316
+    },
+    {
+      "feature": "word__cállate perra",
+      "weight": -2.197062342038217
+    },
+    {
+      "feature": "word__sudaca",
+      "weight": -2.137324436355487
+    },
+    {
+      "feature": "word__los",
+      "weight": -2.0770062344147044
+    },
+    {
+      "feature": "char__rr",
+      "weight": -2.0737814520631184
+    },
+    {
+      "feature": "word__eres la",
+      "weight": -2.043274271536983
+    },
+    {
+      "feature": "word__sudacas",
+      "weight": -1.8643873394555006
+    },
+    {
+      "feature": "word__eres puta",
+      "weight": -1.827345611657449
+    },
+    {
+      "feature": "word__hija",
+      "weight": -1.823529363650329
+    },
+    {
+      "feature": "char__orra ",
+      "weight": -1.7664122509503202
+    },
+    {
+      "feature": "word__moros",
+      "weight": -1.6645222869759166
+    },
+    {
+      "feature": "char__zorr",
+      "weight": -1.6064017798644736
+    },
+    {
+      "feature": "word__gorda",
+      "weight": -1.5996480039434566
+    },
+    {
+      "feature": "char__zor",
+      "weight": -1.5888324363593287
+    },
+    {
+      "feature": "char__ zo",
+      "weight": -1.5812610594688687
+    },
+    {
+      "feature": "char__zorra",
+      "weight": -1.5748051240350636
+    },
+    {
+      "feature": "word__manteros",
+      "weight": -1.5689314178852745
+    },
+    {
+      "feature": "char__ zorr",
+      "weight": -1.5644658913713867
+    }
+  ]
+}

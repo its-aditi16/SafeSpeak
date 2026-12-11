@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+# Datasets are not redistributed (HatEval: gated, CC BY-NC 4.0)
+datasets/raw/
+datasets/processed/
+evaluation/reports/*_predictions.csv
+saved_models/beto_*/
+.streamlit/secrets.toml

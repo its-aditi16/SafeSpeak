@@ -1,0 +1,17 @@
+[theme]
+base = "light"
+primaryColor = "#1757ac"
+backgroundColor = "#F7F9FC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0B1F3A"
+font = "sans serif"
+
+[server]
+maxUploadSize = 50
+address = "localhost"  # local-only by default; remove to expose on your network
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"

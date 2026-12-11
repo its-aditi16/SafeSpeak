@@ -1,0 +1,26 @@
+{
+  "task": "hate",
+  "rows_in": 6599,
+  "conflicting_label_rows_removed": 7,
+  "within_split_duplicates_removed": 85,
+  "cross_split_exact_overlaps_removed": 16,
+  "cross_split_near_duplicates_removed": 38,
+  "near_duplicate_threshold_cosine_char_3_5grams": 0.9,
+  "rows_out": 6453,
+  "final_split_label_counts": {
+    "dev": {
+      "NON_HATE": 276,
+      "HATE_SPEECH": 220
+    },
+    "test": {
+      "NON_HATE": 936,
+      "HATE_SPEECH": 613
+    },
+    "train": {
+      "NON_HATE": 2623,
+      "HATE_SPEECH": 1785
+    }
+  },
+  "train_imbalance_ratio_majority_to_minority": 1.469,
+  "split_strategy": "Official HatEval train/dev/test splits (comparable to SemEval-2019). dev = validation for model selection; test = held-out."
+}

@@ -1,0 +1,39 @@
+{
+  "n_samples": 496,
+  "labels": [
+    "NON_HATE",
+    "HATE_SPEECH"
+  ],
+  "accuracy": 0.8407258064516129,
+  "precision_macro": 0.8384009840098401,
+  "recall_macro": 0.8398221343873518,
+  "f1_macro": 0.8390238892426514,
+  "precision_weighted": 0.841231202634607,
+  "recall_weighted": 0.8407258064516129,
+  "f1_weighted": 0.8408926610799424,
+  "per_class": {
+    "NON_HATE": {
+      "precision": 0.8634686346863468,
+      "recall": 0.8478260869565217,
+      "f1": 0.8555758683729433,
+      "support": 276
+    },
+    "HATE_SPEECH": {
+      "precision": 0.8133333333333334,
+      "recall": 0.8318181818181818,
+      "f1": 0.8224719101123595,
+      "support": 220
+    }
+  },
+  "confusion_matrix": [
+    [
+      234,
+      42
+    ],
+    [
+      37,
+      183
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n    NON_HATE     0.8635    0.8478    0.8556       276\n HATE_SPEECH     0.8133    0.8318    0.8225       220\n\n    accuracy                         0.8407       496\n   macro avg     0.8384    0.8398    0.8390       496\nweighted avg     0.8412    0.8407    0.8409       496\n"
+}
